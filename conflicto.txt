@@ -1,2 +1,1 @@
 Conflicto resuelto
-Cambio temporal para probar revert
